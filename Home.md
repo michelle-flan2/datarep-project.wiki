@@ -4,11 +4,11 @@ My single page app is about First Aid acronyms. There are 9 different buttons ea
 
 My page has the following buttons
 * ABC
-FBOA
-LOCPRESS
-PEARL
-PBOA
-WARTS
-RICE
-RED
-SAMPLE
+* FBOA
+* LOCPRESS
+* PEARL
+* PBOA
+* WARTS
+* RICE
+* RED
+* SAMPLE
